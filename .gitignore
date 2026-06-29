@@ -141,3 +141,65 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# ---------------------------------------------------------------------------
+# Python / ML model (ml-model/)
+# ---------------------------------------------------------------------------
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Distribution / packaging
+*.egg-info/
+.eggs/
+*.egg
+build/
+sdist/
+wheels/
+
+# Test / coverage artifacts
+.pytest_cache/
+.tox/
+.coverage
+.coverage.*
+htmlcov/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Type checker / linter caches
+.mypy_cache/
+.ruff_cache/
+
+# ---------------------------------------------------------------------------
+# Project-specific data & artifacts
+# ---------------------------------------------------------------------------
+
+# Trained model artifacts
+ml-model/model/*
+!ml-model/model/.gitkeep
+
+# Datasets (often large / private)
+ml-model/dataset/*
+!ml-model/dataset/.gitkeep
+
+# User-uploaded files on the server
+server/uploads/*
+!server/uploads/.gitkeep
+
+# ---------------------------------------------------------------------------
+# Editor / OS files
+# ---------------------------------------------------------------------------
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
